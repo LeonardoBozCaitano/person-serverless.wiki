@@ -1,0 +1,1 @@
+Projeto foi implementado utilizando uma arquitetura hexagonal. Que tem como a sua principal característica, a lógica de negócio como centro de todo o serviço.
